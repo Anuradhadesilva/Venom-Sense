@@ -1,0 +1,12 @@
+# Ignore the dataset folder
+dataset/
+snake_dataset/
+
+# Ignore virtual environment
+venv/
+env/
+
+# Ignore system files
+.DS_Store
+__pycache__/
+*.pyc
